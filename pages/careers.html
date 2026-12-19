@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Career Exploration - CSA30203 Web Application Security Specialist e-portfolio.">
+  <title>Career Exploration | Cybersecurity E-Portfolio</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <script src="../js/script.js" defer></script>
+  <style>
+    .career-intro { max-width: 850px; margin: 0 auto; }
+    .career-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .career-card { overflow: hidden; border: 1px solid var(--line); border-radius: 15px; background: #fff; box-shadow: 0 10px 28px rgba(0,0,0,.05); }
+    .career-card-body { padding: 22px; }
+    .career-card h3 { margin: 7px 0 10px; font-size: 19px; }
+    .career-card p, .career-card li { color: var(--muted); font-size: 12px; line-height: 1.8; }
+    .career-card ul { padding-left: 18px; }
+    .career-number { color: var(--green-text); font-size: 10px; font-weight: 800; letter-spacing: .14em; }
+    .career-tag { display: inline-block; padding: 6px 9px; border-radius: 6px; background: var(--blue-soft); color: var(--green-text); font-size: 9px; font-weight: 800; }
+    .career-card.featured { border-color: #39ff14; }
+    .job-evidence-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .job-evidence-card { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+    .job-evidence-card img { display: block; width: 100%; height: 220px; object-fit: contain; object-position: center; background: #f4f6fa; }
+    .job-evidence-copy { padding: 18px 20px; }
+    .job-evidence-copy h3 { margin: 0 0 8px; font-size: 16px; }
+    .job-evidence-copy p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
+    .career-roadmap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .roadmap-step { padding: 18px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+    .roadmap-step span { color: var(--green-text); font-size: 10px; font-weight: 800; }
+    .roadmap-step h3 { margin: 8px 0; font-size: 14px; }
+    .roadmap-step p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
+    .career-section-heading { margin-bottom: 22px; }
+    .career-section-heading p { color: var(--muted); max-width: 680px; }
+    .career-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .career-detail-grid .content-card p, .career-detail-grid .content-card li { color: var(--muted); line-height: 1.8; }
+    @media (max-width: 850px) {
+      .career-grid { grid-template-columns: 1fr; }
+      .career-roadmap { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 600px) {
+      .job-evidence-grid, .career-detail-grid, .career-roadmap { grid-template-columns: 1fr; }
+      .job-evidence-card img { height: auto; max-height: 260px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../index.html" aria-label="Cybersecurity Portfolio home">
+        <span class="brand-mark">AH</span>
+        <span>AMRINHAZIQ<span class="brand-light">PORTFOLIO</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span><span class="sr-only">Toggle navigation</span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="careers.html" class="active" aria-current="page">Career Exploration</a>
+        <a href="selected-career.html">My Career</a>
+        <a href="future.html">Future Prospects</a>
+        <a href="skills.html">Skills &amp; Gaps</a>
+        <a href="development.html">Development Plan</a>
+        <a href="reflection.html">Reflection</a>
+        <a href="evidence.html">Evidence</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">02 / CAREER EXPLORATION</p>
+        <h1>Career Exploration</h1>
+        <p class="lead">Comparing cybersecurity careers and identifying a pathway that connects with my software development background.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container career-intro">
+        <div class="content-card">
+          <p class="eyebrow">CSA30203 · INDIVIDUAL E-PORTFOLIO</p>
+          <h2>Exploring Three Security-Related Careers</h2>
+          <p>As a Bachelor of Computer Science (Software Development) (Hons) student, I am interested in careers that combine programming, software development and cybersecurity. I explored three related career pathways: Web Application Security Specialist, Application Security Engineer and DevSecOps Engineer.</p>
+          <p>These roles contribute to protecting digital systems, but they focus on different stages of application development and deployment.</p>
+          <div class="callout">
+            <strong>My current position</strong>
+            <p>My knowledge of Python, Java, database management and software development provides a foundation for further learning. I am still developing practical skills in security testing, vulnerability assessment and secure coding.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="career-section-heading">
+          <p class="eyebrow">CAREER COMPARISON</p>
+          <h2>Three Possible Career Pathways</h2>
+          <p>The following comparison outlines typical responsibilities, technical skills and professional skills for each role.</p>
+        </div>
+        <div class="career-grid">
+          <article class="career-card featured">
+            <div class="career-card-body">
+              <span class="career-number">PATHWAY 01</span><br><span class="career-tag">MY PREFERRED PATHWAY</span>
+              <h3>Web Application Security Specialist</h3>
+              <p>Focuses on finding and reducing security weaknesses in websites, web applications and APIs.</p>
+              <strong>Responsibilities</strong>
+              <ul>
+                <li>Assess web applications for vulnerabilities.</li>
+                <li>Test authentication, access control and input validation.</li>
+                <li>Recommend fixes and explain security risks.</li>
+              </ul>
+              <strong>Technical skills</strong>
+              <p>Web technologies, Python or Java, HTTP, OWASP Top 10, Burp Suite and OWASP ZAP.</p>
+              <strong>Professional skills</strong>
+              <p>Analytical thinking, attention to detail, ethical judgement and clear reporting.</p>
+              <strong>Possible industries</strong>
+              <p>Software companies, banking, e-commerce, telecommunications and cybersecurity consulting.</p>
+            </div>
+          </article>
+
+          <article class="career-card">
+            <div class="career-card-body">
+              <span class="career-number">PATHWAY 02</span>
+              <h3>Application Security Engineer</h3>
+              <p>Works with software teams to build security into applications throughout the development lifecycle.</p>
+              <strong>Responsibilities</strong>
+              <ul>
+                <li>Review source code and identify weaknesses.</li>
+                <li>Conduct threat modelling and security testing.</li>
+                <li>Help developers remediate vulnerabilities.</li>
+              </ul>
+              <strong>Technical skills</strong>
+              <p>Secure coding, source-code review, SAST, DAST and vulnerability management.</p>
+              <strong>Professional skills</strong>
+              <p>Collaboration, communication, critical thinking and problem-solving.</p>
+              <strong>Possible industries</strong>
+              <p>Software development, fintech, healthcare technology and enterprise IT.</p>
+            </div>
+          </article>
+
+          <article class="career-card">
+            <div class="career-card-body">
+              <span class="career-number">PATHWAY 03</span>
+              <h3>DevSecOps Engineer</h3>
+              <p>Integrates security practices into software development, automated testing and deployment pipelines.</p>
+              <strong>Responsibilities</strong>
+              <ul>
+                <li>Automate security checks in CI/CD pipelines.</li>
+                <li>Support secure cloud and deployment environments.</li>
+                <li>Monitor and manage software vulnerabilities.</li>
+              </ul>
+              <strong>Technical skills</strong>
+              <p>Scripting, Git, CI/CD, Docker, cloud platforms and security automation.</p>
+              <strong>Professional skills</strong>
+              <p>Adaptability, teamwork, continuous learning and communication.</p>
+              <strong>Possible industries</strong>
+              <p>Cloud services, software companies, banking and large IT organisations.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:#f8faff">
+      <div class="container">
+        <div class="career-section-heading">
+          <p class="eyebrow">MALAYSIAN INDUSTRY EVIDENCE</p>
+          <h2>Examples of Real Job Advertisements</h2>
+          <p>The following screenshots were supplied as examples of Malaysian job advertisements. They illustrate how employers describe roles and requirements in the cybersecurity and software industry.</p>
+        </div>
+        <div class="job-evidence-grid">
+          <article class="job-evidence-card">
+            <img src="../assets/job-hilti-devsecops.png" alt="Screenshot of a Hilti DevSecOps Engineer job advertisement in Petaling Jaya, Selangor">
+            <div class="job-evidence-copy">
+              <h3>Hilti — DevSecOps Engineer</h3>
+              <p>This advertisement is an example of a DevSecOps position in Petaling Jaya. It shows how employers in Malaysia describe the combined development and security skills they expect.</p>
+            </div>
+          </article>
+          <article class="job-evidence-card">
+            <img src="../assets/job-devops-engineer.png" alt="Screenshot of a DevOps Engineer job advertisement showing the role details and job description">
+            <div class="job-evidence-copy">
+              <h3>Accenture — DevOps Engineer</h3>
+              <p>This listing provides an example of a DevOps-related role. DevOps is closely related to DevSecOps, although a DevOps title alone does not confirm that the position includes security responsibilities.</p>
+            </div>
+          </article>
+          <article class="job-evidence-card">
+            <img src="../assets/job-randstad-security-specialist.png" alt="Screenshot of a Randstad Senior Application Perimeter Security Specialist job advertisement in Kuala Lumpur">
+            <div class="job-evidence-copy">
+              <h3>Randstad — Senior Application Perimeter Security Specialist</h3>
+              <p>The screenshot shows a senior security specialist vacancy in Kuala Lumpur, with a displayed salary of RM20,000. It provides evidence of specialist-level security opportunities in Malaysia.</p>
+            </div>
+          </article>
+        </div>
+        <p class="muted" style="font-size:11px;margin-top:16px">Evidence note: These screenshots were captured in December 2026. Job advertisements may expire or change.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="career-section-heading">
+          <p class="eyebrow">MY CAREER DIRECTION</p>
+          <h2>Why I Selected Web Application Security</h2>
+        </div>
+        <div class="career-detail-grid">
+          <article class="content-card">
+            <h3>Connection to my studies</h3>
+            <ul>
+              <li><strong>Python and Java:</strong> provide programming foundations for understanding application logic and security automation.</li>
+              <li><strong>Web development:</strong> helps me understand how web applications are structured and how users interact with them.</li>
+              <li><strong>Database management:</strong> helps me understand how applications store and retrieve information.</li>
+              <li><strong>Network security coursework:</strong> introduces security threats, protection and defensive concepts.</li>
+            </ul>
+          </article>
+          <article class="content-card">
+            <h3>Skills I need to develop</h3>
+            <ul>
+              <li>Understanding the OWASP Top 10 and common web vulnerabilities.</li>
+              <li>Practising web security testing in authorised training environments.</li>
+              <li>Learning tools such as Burp Suite and OWASP ZAP.</li>
+              <li>Improving secure coding, technical reporting and vulnerability remediation.</li>
+            </ul>
+          </article>
+        </div>
+        <div class="content-card" style="margin-top:18px">
+          <p class="eyebrow">QUALIFICATIONS &amp; LEARNING GOALS</p>
+          <h3>Preparing for the Career</h3>
+          <p>A Computer Science or Software Development degree provides a relevant foundation. As I progress, I can consider cybersecurity learning pathways and certifications such as CompTIA Security+, Certified Ethical Hacker (CEH) or Certified Secure Software Lifecycle Professional (CSSLP). These are possible future goals, not qualifications I currently hold.</p>
+          <p>I also plan to use OWASP learning materials and legal practice laboratories to develop practical skills before attempting advanced certifications.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background:#f8faff">
+      <div class="container">
+        <div class="career-section-heading">
+          <p class="eyebrow">LONG-TERM DEVELOPMENT</p>
+          <h2>Illustrative Career Progression</h2>
+        </div>
+        <div class="career-roadmap">
+          <article class="roadmap-step"><span>STAGE 01</span><h3>University Student</h3><p>Build programming, database, web development and cybersecurity foundations.</p></article>
+          <article class="roadmap-step"><span>STAGE 02</span><h3>Entry-Level Role</h3><p>Gain practical experience in a junior security, testing or software role.</p></article>
+          <article class="roadmap-step"><span>STAGE 03</span><h3>Security Specialist</h3><p>Develop expertise in web application testing and vulnerability remediation.</p></article>
+          <article class="roadmap-step"><span>STAGE 04</span><h3>Senior / Lead Role</h3><p>Lead assessments and guide teams in secure application development.</p></article>
+        </div>
+        <p class="muted" style="font-size:11px;margin-top:14px">Career titles and progression vary between employers; this roadmap is an illustrative plan rather than a guaranteed sequence.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container career-intro">
+        <div class="content-card">
+          <p class="eyebrow">PERSONAL REFLECTION</p>
+          <h2>My Career Decision</h2>
+          <p>After exploring these three career pathways, I have identified Web Application Security Specialist as the career that best matches my interests and academic background. My studies in software development and my experience with Python and Java give me a foundation for understanding how applications are built.</p>
+          <p>However, I recognise that I still need to improve my knowledge of web vulnerabilities, secure coding, penetration testing and application security tools. I plan to study the OWASP Top 10, practise in authorised security-testing laboratories and gradually develop my ability to identify and explain security weaknesses.</p>
+          <p>In the long term, I hope to contribute to building secure, reliable and trustworthy web applications. I understand that this goal requires continuous learning, practical experience and professional responsibility.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="../index.html"><span class="brand-mark">AH</span><span>AMRINHAZIQ<span class="brand-light">PORTFOLIO</span></span></a>
+      <p>CSA30203 · Special Topics in Computer Network Security</p>
+      <p class="copyright">© <span data-year></span> Muhammad Amrin Haziq bin Hazri. Academic e-portfolio.</p>
+    </div>
+  </footer>
+</body>
+</html>
